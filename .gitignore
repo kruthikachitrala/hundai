@@ -1,0 +1,12 @@
+node_modules/
+data/
+uploads/
+.env
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.production

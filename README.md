@@ -1,1 +1,0 @@
-# hyundai-automotive-ai-assistant

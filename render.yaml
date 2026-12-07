@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: hyundai-atlas-rag
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: DB_PATH
+        value: /app/data/hyundai_atlas.db
+      - key: UPLOAD_DIR
+        value: /app/data/uploads
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: llama-3.3-70b-versatile
